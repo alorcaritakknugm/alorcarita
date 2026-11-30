@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ChevronUp } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { lenis } from "@/components/SmoothScroll";
 
 export default function ScrollToTop() {
   const [isVisible, setIsVisible] = useState(false);
@@ -21,10 +22,8 @@ export default function ScrollToTop() {
   }, []);
 
   const scrollToTop = () => {
-    // @ts-ignore
-    if (window.lenis) {
-      // @ts-ignore
-      window.lenis.scrollTo(0);
+    if (lenis) {
+      lenis.scrollTo(0);
     } else {
       window.scrollTo({ top: 0, behavior: "smooth" });
     }

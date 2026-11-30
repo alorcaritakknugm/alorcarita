@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ChevronDown, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useRef } from "react";
+import { lenis } from "@/components/SmoothScroll";
 
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -146,8 +147,7 @@ export default function Hero() {
             href="#profil" 
             onClick={(e) => {
               e.preventDefault();
-              // @ts-ignore
-              if (window.lenis) window.lenis.scrollTo("#profil");
+              lenis?.scrollTo("#profil");
             }}
             className="mt-12 inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-alor-cyan text-white hover:bg-alor-cyan-dark transition-all duration-300 text-sm font-semibold tracking-wide group hover:shadow-xl active:scale-95"
           >

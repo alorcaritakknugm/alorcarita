@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { lenis } from "@/components/SmoothScroll";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -18,10 +19,8 @@ export default function Navbar() {
     const targetElement = document.getElementById(targetId);
     
     if (targetElement) {
-      // @ts-ignore
-      if (window.lenis) {
-        // @ts-ignore
-        window.lenis.scrollTo(targetElement);
+      if (lenis) {
+        lenis.scrollTo(targetElement);
       } else {
         targetElement.scrollIntoView({ behavior: "smooth" });
       }
