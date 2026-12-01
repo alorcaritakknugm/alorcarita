@@ -127,16 +127,12 @@ export default function Navbar() {
           </div>
 
           <a
-            href="https://kaboladigitalhub.com"
+            href="https://jelajah.alorcarita.com"
             target="_blank"
-            rel="noopener noreferrer"
-            className="px-5 py-2 lg:px-6 lg:py-2.5 rounded-full bg-alor-cyan text-white font-medium hover:bg-alor-cyan-dark hover:-translate-y-0.5 transition-all duration-300 pointer-events-none opacity-50 relative group text-xs lg:text-sm"
-            title="Coming Soon"
+            rel="noopener"
+            className="px-5 py-2 lg:px-6 lg:py-2.5 rounded-full bg-alor-cyan text-white font-medium hover:bg-alor-cyan-dark hover:-translate-y-0.5 transition-all duration-300 text-xs lg:text-sm"
           >
             Kabola Hub
-            <span className="absolute -top-3 -right-2 bg-rose-500 text-white text-[9px] lg:text-[10px] px-2 py-0.5 rounded-full font-bold group-hover:scale-110 transition-transform">
-              Soon
-            </span>
           </a>
         </nav>
 
@@ -188,9 +184,14 @@ export default function Navbar() {
                 );
               })}
               <div className="pt-2 px-2 mt-2 border-t border-slate-200/20">
-                <span className={`block px-4 py-3 text-center rounded-xl border text-sm font-medium ${isScrolled ? "border-slate-200 text-slate-400 bg-slate-50" : "border-white/20 text-white/50 bg-white/5"}`}>
-                  Kabola Digital Hub (Coming Soon)
-                </span>
+                <a
+                  href="https://jelajah.alorcarita.com"
+                  target="_blank"
+                  rel="noopener"
+                  className={`block px-4 py-3 text-center rounded-xl border text-sm font-medium ${isScrolled ? "border-alor-cyan/30 text-alor-cyan bg-alor-cyan/5" : "border-white/30 text-white bg-white/10"}`}
+                >
+                  Kabola Digital Hub
+                </a>
               </div>
             </div>
           </motion.div>

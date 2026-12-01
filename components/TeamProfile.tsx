@@ -95,7 +95,7 @@ export default function TeamProfile() {
             >
               <div className="bg-white p-4 pb-16 rounded shadow-2xl shadow-ocean-blue/20 border border-slate-100 relative group">
                  <div className="relative aspect-[4/5] overflow-hidden rounded-sm mb-4">
-                    <Image src="/images/view-3.jpg" alt="Field Mission" fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                    <Image src="/images/view-3.jpg" alt="Pemandangan alam Alor, lokasi kegiatan KKN" fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
                     <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/handmade-paper.png')] pointer-events-none" />
                  </div>
                  <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full text-center">
@@ -119,7 +119,7 @@ export default function TeamProfile() {
                  {/* Secondary Glassy Tape */}
                  <div className="absolute -top-4 right-4 w-20 h-8 bg-white/20 backdrop-blur-[4px] border border-white/30 rotate-12 z-20" />
                  <div className="relative aspect-square opacity-40 grayscale contrast-125">
-                    <Image src="/images/view-2.jpg" alt="Detail Shot" fill className="object-cover" />
+                    <Image src="/images/view-2.jpg" alt="Pemandangan alam Alor" fill className="object-cover" />
                  </div>
               </div>
             </motion.div>
@@ -133,7 +133,7 @@ export default function TeamProfile() {
                className="absolute bottom-4 -right-0 z-30 bg-ocean-blue p-2 rounded-full border-2 border-white shadow-lg group hover:scale-110 transition-transform"
             >
                <div className="w-7 h-7 relative">
-                  <Image src="/images/dugong-white.png" alt="Mascot" fill className="object-contain invert brightness-0 grayscale-0" />
+                  <Image src="/images/dugong-white.png" alt="Maskot dugong Alor Carita" fill className="object-contain invert brightness-0 grayscale-0" />
                </div>
                <div className="absolute -top-1 -right-1 bg-alor-cyan text-white p-1 rounded-full shadow-sm">
                   <Pin className="w-2.5 h-2.5" />
