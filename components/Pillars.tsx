@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useEffect, useState } from "react";
+import { useRef } from "react";
 import { Waves, Sprout, Sailboat, Store, HeartPulse, GraduationCap, Laptop, Users, Target } from "lucide-react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
@@ -20,31 +20,31 @@ const PageFace = ({ children, isBack = false, className = "" }: { children: Reac
   </div>
 );
 
-export default function Pillars() {
-  const pillars = [
-    { id: 1, title: "Alor Maju", subtitle: "Infrastruktur", desc: "Mitigasi bencana, pengelolaan sampah berbasis masyarakat, dan penyediaan air bersih.", icon: <Waves className="w-5 h-5" />, accent: "text-sky-600", accentBg: "bg-sky-100 border-sky-200" },
-    { id: 2, title: "Alor Mandiri", subtitle: "Potensi Lokal", desc: "Pengerahan sektor pertanian, ketahanan pangan, dan pelestarian budaya lokal.", icon: <Sprout className="w-5 h-5" />, accent: "text-emerald-600", accentBg: "bg-emerald-50 border-emerald-200" },
-    { id: 3, title: "Alor Pesona Bahari", subtitle: "Pariwisata", desc: "Pariwisata pesisir berbasis masyarakat dan fasilitas pendukung.", icon: <Sailboat className="w-5 h-5" />, accent: "text-blue-600", accentBg: "bg-blue-50 border-blue-200" },
-    { id: 4, title: "Alor Niaga", subtitle: "Ekonomi", desc: "Pengembangan UMKM lokal dan peningkatan nilai tambah produk masyarakat.", icon: <Store className="w-5 h-5" />, accent: "text-amber-600", accentBg: "bg-amber-50 border-amber-200" },
-    { id: 5, title: "Alor Sehat", subtitle: "Kesehatan", desc: "Edukasi kesehatan preventif dan kesadaran hidup bersih dan sehat.", icon: <HeartPulse className="w-5 h-5" />, accent: "text-rose-600", accentBg: "bg-rose-50 border-rose-200" },
-    { id: 6, title: "Alor Belajar", subtitle: "Pendidikan", desc: "Penguatan literasi, nonformal, dan pendampingan pembelajaran anak.", icon: <GraduationCap className="w-5 h-5" />, accent: "text-violet-600", accentBg: "bg-violet-50 border-violet-200" },
-    { id: 7, title: "Alor Cakap Teknologi", subtitle: "Teknologi", desc: "Pelatihan teknologi untuk pemasaran digital dan sistem informasi desa.", icon: <Laptop className="w-5 h-5" />, accent: "text-indigo-600", accentBg: "bg-indigo-50 border-indigo-200" },
-    { id: 8, title: "Alor Bersinergi", subtitle: "Kelembagaan", desc: "Sinergi antar lembaga desa dan kapasitas organisasi masyarakat.", icon: <Users className="w-5 h-5" />, accent: "text-teal-600", accentBg: "bg-teal-50 border-teal-200" }
-  ];
+const pillars = [
+  { id: 1, title: "Alor Maju", subtitle: "Infrastruktur", desc: "Mitigasi bencana, pengelolaan sampah berbasis masyarakat, dan penyediaan air bersih.", icon: <Waves className="w-5 h-5" />, accent: "text-sky-600", accentBg: "bg-sky-100 border-sky-200" },
+  { id: 2, title: "Alor Mandiri", subtitle: "Potensi Lokal", desc: "Pengerahan sektor pertanian, ketahanan pangan, dan pelestarian budaya lokal.", icon: <Sprout className="w-5 h-5" />, accent: "text-emerald-600", accentBg: "bg-emerald-50 border-emerald-200" },
+  { id: 3, title: "Alor Pesona Bahari", subtitle: "Pariwisata", desc: "Pariwisata pesisir berbasis masyarakat dan fasilitas pendukung.", icon: <Sailboat className="w-5 h-5" />, accent: "text-blue-600", accentBg: "bg-blue-50 border-blue-200" },
+  { id: 4, title: "Alor Niaga", subtitle: "Ekonomi", desc: "Pengembangan UMKM lokal dan peningkatan nilai tambah produk masyarakat.", icon: <Store className="w-5 h-5" />, accent: "text-amber-600", accentBg: "bg-amber-50 border-amber-200" },
+  { id: 5, title: "Alor Sehat", subtitle: "Kesehatan", desc: "Edukasi kesehatan preventif dan kesadaran hidup bersih dan sehat.", icon: <HeartPulse className="w-5 h-5" />, accent: "text-rose-600", accentBg: "bg-rose-50 border-rose-200" },
+  { id: 6, title: "Alor Belajar", subtitle: "Pendidikan", desc: "Penguatan literasi, nonformal, dan pendampingan pembelajaran anak.", icon: <GraduationCap className="w-5 h-5" />, accent: "text-violet-600", accentBg: "bg-violet-50 border-violet-200" },
+  { id: 7, title: "Alor Cakap Teknologi", subtitle: "Teknologi", desc: "Pelatihan teknologi untuk pemasaran digital dan sistem informasi desa.", icon: <Laptop className="w-5 h-5" />, accent: "text-indigo-600", accentBg: "bg-indigo-50 border-indigo-200" },
+  { id: 8, title: "Alor Bersinergi", subtitle: "Kelembagaan", desc: "Sinergi antar lembaga desa dan kapasitas organisasi masyarakat.", icon: <Users className="w-5 h-5" />, accent: "text-teal-600", accentBg: "bg-teal-50 border-teal-200" }
+];
 
-  const PillarItem = ({ pillar }: { pillar: typeof pillars[0] }) => (
-    <div className="flex gap-5 group items-start">
-      <div className={`shrink-0 w-12 h-12 rounded-xl flex items-center justify-center ${pillar.accentBg} border ${pillar.accent} transition-transform group-hover:-rotate-6 group-hover:scale-110`}>
-        {pillar.icon}
-      </div>
-      <div>
-        <h4 className="font-title text-lg text-ocean-blue group-hover:text-alor-cyan transition-colors leading-tight mb-1">{pillar.title}</h4>
-        <div className="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-alor-cyan/80 mb-1.5">{pillar.subtitle}</div>
-        <p className="text-sm md:text-base text-slate-600 leading-relaxed font-satoshi">{pillar.desc}</p>
-      </div>
+const PillarItem = ({ pillar }: { pillar: (typeof pillars)[number] }) => (
+  <div className="flex gap-5 group items-start">
+    <div className={`shrink-0 w-12 h-12 rounded-xl flex items-center justify-center ${pillar.accentBg} border ${pillar.accent} transition-transform group-hover:-rotate-6 group-hover:scale-110`}>
+      {pillar.icon}
     </div>
-  );
+    <div>
+      <h4 className="font-title text-lg text-ocean-blue group-hover:text-alor-cyan transition-colors leading-tight mb-1">{pillar.title}</h4>
+      <div className="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-alor-cyan/80 mb-1.5">{pillar.subtitle}</div>
+      <p className="text-sm md:text-base text-slate-600 leading-relaxed font-satoshi">{pillar.desc}</p>
+    </div>
+  </div>
+);
 
+export default function Pillars() {
   // Desktop Scroll Animation Logic
   const containerRef = useRef<HTMLDivElement>(null);
   
@@ -185,7 +185,7 @@ export default function Pillars() {
                       <PillarItem pillar={pillars[6]} />
                       <PillarItem pillar={pillars[7]} />
                     </div>
-                    <div className="mt-auto pt-4 text-center font-serif text-[#8B5A2B] italic text-[10px] md:text-base">"Membangun Alor"</div>
+                    <div className="mt-auto pt-4 text-center font-serif text-[#8B5A2B] italic text-[10px] md:text-base">&ldquo;Membangun Alor&rdquo;</div>
                     <div className="mt-auto text-left text-[8px] md:text-xs font-serif text-[#d4c3ab]">Halaman 4</div>
                   </div>
                 </PageFace>

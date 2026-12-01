@@ -3,9 +3,12 @@
 import { useEffect, ReactNode } from "react";
 import Lenis from "lenis";
 
+// Shared instance for programmatic scrolling. Not on `window`: Lenis already owns `window.lenis` for its own metadata.
+export let lenis: Lenis | null = null;
+
 export default function SmoothScroll({ children }: { children: ReactNode }) {
   useEffect(() => {
-    const lenis = new Lenis({
+    const instance = new Lenis({
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       orientation: "vertical",
@@ -14,22 +17,14 @@ export default function SmoothScroll({ children }: { children: ReactNode }) {
       wheelMultiplier: 1,
       touchMultiplier: 2,
       infinite: false,
+      autoRaf: true,
     });
 
-    // @ts-ignore
-    window.lenis = lenis;
-
-    function raf(time: number) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
+    lenis = instance;
 
     return () => {
-      lenis.destroy();
-      // @ts-ignore
-      window.lenis = null;
+      instance.destroy();
+      lenis = null;
     };
   }, []);
 

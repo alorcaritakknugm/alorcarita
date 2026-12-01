@@ -1,9 +1,10 @@
 "use client";
 
-import { ArrowRight, Signal, Globe, BookOpen, ShoppingBag, Heart, Navigation2, Compass, Palmtree } from "lucide-react";
+import { ArrowRight, BookOpen, ShoppingBag, Heart, Compass, Palmtree } from "lucide-react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import Image from "next/image";
 import { useState, useRef } from "react";
+import { lenis } from "@/components/SmoothScroll";
 
 export default function CTA() {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
@@ -218,8 +219,7 @@ export default function CTA() {
                   href="#pilar" 
                   onClick={(e) => {
                     e.preventDefault();
-                    // @ts-ignore
-                    if (window.lenis) window.lenis.scrollTo("#pilar");
+                    lenis?.scrollTo("#pilar");
                   }}
                   className="text-ocean-blue font-bold text-sm transition-all flex items-center gap-2 group underline-offset-4 hover:underline"
                 >

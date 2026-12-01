@@ -1,6 +1,6 @@
 "use client";
 
-import { Users, HeartPulse, GraduationCap, Laptop, BookOpen, Compass, Pin } from "lucide-react";
+import { Compass, Pin } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 import Image from "next/image";
 
@@ -165,7 +165,7 @@ export default function TeamProfile() {
               <motion.div variants={itemVariants} className="mb-8 relative z-10">
                 <span className="inline-block text-alor-cyan font-bold text-[10px] uppercase tracking-[0.3em] mb-4">Profil Misi: Alor Carita</span>
                 <p className="text-ocean-blue text-base md:text-lg font-satoshi leading-relaxed text-justify italic opacity-85 decoration-alor-cyan/20 underline-offset-8">
-                  "Tim KKN-PPM Alor Carita merupakan wujud nyata komitmen pengabdian Universitas Gadjah Mada untuk mengurai narasi potensi lokal yang belum tersentuh di jantung Alor."
+                  &ldquo;Tim KKN-PPM Alor Carita merupakan wujud nyata komitmen pengabdian Universitas Gadjah Mada untuk mengurai narasi potensi lokal yang belum tersentuh di jantung Alor.&rdquo;
                 </p>
               </motion.div>
 

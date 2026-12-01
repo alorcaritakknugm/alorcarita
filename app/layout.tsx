@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import SmoothScroll from "@/components/SmoothScroll";
+import ScrollToTop from "@/components/ScrollToTop";
 
 const foremost = localFont({
   src: [
@@ -32,12 +34,10 @@ const satoshi = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://alorcarita.com"),
   title: "Alor Carita - KKN-PPM UGM",
   description: "Landing page for Tim KKN-PPM UGM 2026 Alor Carita",
 };
-
-import SmoothScroll from "@/components/SmoothScroll";
-import ScrollToTop from "@/components/ScrollToTop";
 
 export default function RootLayout({
   children,
