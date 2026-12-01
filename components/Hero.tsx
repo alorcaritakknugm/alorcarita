@@ -42,7 +42,7 @@ export default function Hero() {
       >
         <Image 
           src="/images/view-5.jpg" 
-          alt="Alor Island" 
+          alt="Pemandangan alam Pulau Alor" 
           fill 
           className="object-cover object-center" 
           priority 
@@ -98,7 +98,7 @@ export default function Hero() {
         
         {/* Logo - Elegant & Simple Fade In */}
         <div className="relative inline-flex flex-col items-center justify-center">
-          <motion.div 
+          <motion.h1 
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ 
@@ -110,12 +110,12 @@ export default function Hero() {
           >
             <Image
               src="/logos/logo-text.svg"
-              alt="Alor Carita Text Typography"
+              alt="Alor Carita"
               fill
               className="object-contain"
               priority
             />
-          </motion.div>
+          </motion.h1>
         </div>
 
         {/* KKN Badge - Subtle Slide Up */}

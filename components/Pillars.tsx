@@ -147,14 +147,14 @@ export default function Pillars() {
                 <PageFace isBack={false} className="bg-[#e8decb] rounded-r-xl shadow-[inset_0_0_20px_rgba(0,0,0,0.1)]">
                    <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/handmade-paper.png')] opacity-20 pointer-events-none" />
                    <div className="h-full flex flex-col items-center justify-center opacity-[0.05]">
-                      <Image src="/logos/logo-text.svg" alt="Pattern" width={250} height={250} className="grayscale" />
+                      <Image src="/logos/logo-text.svg" alt="" width={250} height={250} className="grayscale" />
                    </div>
                 </PageFace>
                 <PageFace isBack={true} className="bg-[#5c3a1a] rounded-l-xl overflow-hidden shadow-[inset_0_0_50px_rgba(0,0,0,0.6)]">
                   <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/leather-3.png')] opacity-30 mix-blend-multiply pointer-events-none" />
                   <div className="absolute inset-1 md:inset-2 border md:border-2 border-[#d4c3ab]/30 rounded-lg pointer-events-none" />
                   <div className="flex flex-col items-center justify-center h-full text-center p-4 md:p-12">
-                     <Image src="/logos/logo-text.svg" alt="Logo" width={90} height={90} className="md:w-[150px]" />
+                     <Image src="/logos/logo-text.svg" alt="Alor Carita" width={90} height={90} className="md:w-[150px]" />
                      <div className="mt-4 md:mt-8 border-t border-[#d4c3ab]/30 pt-4 md:pt-8 w-full">
                         <p className="font-serif text-[#d4c3ab] text-[8px] md:text-xs tracking-widest ">Segera Menyapa</p>
                      </div>
@@ -254,7 +254,7 @@ export default function Pillars() {
                    <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/handmade-paper.png')] opacity-20 pointer-events-none" />
                    <div className="absolute inset-0 bg-[linear-gradient(90deg,transparent_80%,rgba(0,0,0,0.15)_100%)] pointer-events-none" />
                    <div className="h-full flex flex-col items-center justify-center opacity-[0.05]">
-                      <Image src="/logos/logo-text.svg" alt="Pattern" width={150} height={150} className="md:w-[250px] grayscale" />
+                      <Image src="/logos/logo-text.svg" alt="" width={150} height={150} className="md:w-[250px] grayscale" />
                    </div>
                 </PageFace>
               </motion.div>
