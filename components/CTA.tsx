@@ -205,14 +205,16 @@ export default function CTA() {
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-6 justify-center lg:justify-start">
-                <motion.button 
+                <motion.a
+                  href="https://jelajah.alorcarita.com"
+                  target="_blank"
+                  rel="noopener"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   className="px-8 py-3.5 bg-alor-cyan text-white rounded-full font-bold text-sm shadow-lg shadow-alor-cyan/20 transition-all flex items-center gap-3"
                 >
                   <span>Kabola Digital Hub</span>
-                  <span className="px-2 py-0.5 bg-white/20 text-white text-[9px] rounded-full font-black uppercase tracking-tighter">Soon</span>
-                </motion.button>
+                </motion.a>
 
                 <motion.a 
                   whileHover={{ x: 5 }}
